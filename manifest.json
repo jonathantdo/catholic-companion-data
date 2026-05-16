@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-05-16",
+  "calendar": {
+    "dataVersion": 1,
+    "url": "https://raw.githubusercontent.com/jonathantdo/catholic-companion-data/main/liturgicalCalendar.json"
+  },
+  "app": {
+    "latestVersion": "1.0.0",
+    "minSupportedVersion": "1.0.0",
+    "updateUrl": "https://apps.apple.com/app/catholic-companion/id000000000",
+    "message": "A new version of Catholic Companion is available with the latest improvements."
+  }
+}
