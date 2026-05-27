@@ -1,14 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-05-16",
+  "generatedAt": "2026-05-26T00:00:00Z",
   "calendar": {
     "dataVersion": 1,
     "url": "https://raw.githubusercontent.com/jonathantdo/catholic-companion-data/main/liturgicalCalendar.json"
   },
+  "prayers": {
+    "dataVersion": 1,
+    "url": "https://raw.githubusercontent.com/jonathantdo/catholic-companion-data/main/prayers.json"
+  },
   "app": {
     "latestVersion": "1.0.0",
     "minSupportedVersion": "1.0.0",
-    "updateUrl": "https://apps.apple.com/app/catholic-companion/id000000000",
-    "message": "A new version of Catholic Companion is available with the latest improvements."
+    "updateUrl": "https://apps.apple.com/app/YOUR_APP_ID",
+    "message": "A new version of Prayer Explorer is available with updated prayers and calendar."
   }
 }
